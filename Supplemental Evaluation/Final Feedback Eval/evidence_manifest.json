@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "source": "User-provided completed-run CSVs; raw JSON and original run manifests not supplied for independent verification",
+  "model_sha256": "e7e440cacfc5926e4eab482bc9baad188eebedf2dbab22b21b3d49fcffac4239",
+  "risk_inputs": {
+    "impact": "medium",
+    "urgency": "low",
+    "critical_outage": "no",
+    "active_security_incident": "no",
+    "critical_recovery_failure": "no"
+  },
+  "files": {
+    "comparative_metrics.csv": "a3df3d99f95ae14479f177fae4c58268aa4c09b317c2a6e5e7ca2f16ace27df2",
+    "independent_results.csv": "7d3b61b61fdd54bc40e866f9e675bec9685d8fbacf40d663563e9e7bf6a0960f",
+    "frozen_results.csv": "ff792c6817527b026b17f8a3ddbb7d2dfda425ebf7f059c08400f1495ff76ca3",
+    "Run-IntegratedAblation-v1_1.ps1": "d54407597a07980cfe6c86da8bb96e5cf98751d8791940065474ef483a5576cc"
+  }
+}
